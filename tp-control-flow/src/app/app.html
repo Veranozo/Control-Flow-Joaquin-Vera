@@ -1,0 +1,11 @@
+@if (usuarioLogueado) {
+  <p>Bienvenido!</p>
+}@else {
+<p>Hasta Luego!</p>
+}
+<button (click)="botonLog()">
+  {{ usuarioLogueado ? "Cerrar sesion" : "Iniciar Sesion"}}
+</button>
+
+<hr>
+
